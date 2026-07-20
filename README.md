@@ -1,5 +1,22 @@
 ## Hi, I'm Lewis 👋
 
-I'm a Mathematics student at Imperial College London with an interest in **Data Science** and **Statistics**.
+Mathematics student at Imperial College London, focused on **Data Science & Statistics**: predictive modelling, recommendation systems, and experiment design.
 
-I'm particularly interested in applying mathematical and statistical methods to real-world problems, from predictive modelling and recommendation systems to A/B testing and data-driven decision making.
+I like problems where the model is only half the job: knowing whether a result is *actually* significant matters just as much.
+
+### 🔧 Toolkit
+`Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `Streamlit`
+
+### 📌 Featured work
+
+**[Song Recommendation System](https://github.com/lewistang-uk/song-recommendation-system)**
+Multi-view recommender (audio + lyrics) for Taylor Swift's catalogue, with a custom historical-weighting scheme validated with a properly powered A/B-simulation (1,249 users/arm, Bonferroni-corrected). Treatment beat control 80.3% vs 71.3% (p < 0.001).
+**[Live demo →](https://song-recommendation-system-d4iswpem8dnzoxdgqgzadv.streamlit.app/)**
+
+**[Health Risk Prediction](https://github.com/lewistang-uk/health-risk-prediction)**
+Classification pipeline on 690k+ records (Kaggle Playground S6E7). Compared 4 models on balanced accuracy for class imbalance; best model hit 0.937 validation / 0.933 leaderboard, with permutation importance identifying sleep and stress as top predictors.
+
+**[Marketing Campaign Analysis](https://github.com/lewistang-uk/marketing-campaign-sql)**
+SQL-driven analysis of a 4-table, 400k-event ad campaign dataset, translating query results into concrete budget-allocation recommendations.
+
+### 📫 [LinkedIn](https://linkedin.com/in/lewis-tang-uk)

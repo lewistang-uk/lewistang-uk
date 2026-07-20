@@ -10,8 +10,7 @@ I like problems where the model is only half the job: knowing whether a result i
 ### 📌 Featured work
 
 **[Song Recommendation System](https://github.com/lewistang-uk/song-recommendation-system)**
-Multi-view recommender (audio + lyrics) for Taylor Swift's catalogue, with a custom historical-weighting scheme validated with a properly powered A/B-simulation (1,249 users/arm, Bonferroni-corrected). Treatment beat control 80.3% vs 71.3% 
-(p < 0.001).
+Multi-view recommender (audio + lyrics) for Taylor Swift's catalogue, with a custom historical-weighting scheme validated with a properly powered A/B-simulation (1,249 users/arm, Bonferroni-corrected). Treatment outperformed control 80.3% vs 71.3% (p < 0.001).
 **[Live demo →](https://song-recommendation-system-d4iswpem8dnzoxdgqgzadv.streamlit.app/)**
 
 **[Health Risk Prediction](https://github.com/lewistang-uk/health-risk-prediction)**

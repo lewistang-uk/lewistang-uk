@@ -2,8 +2,7 @@
 
 Mathematics student at Imperial College London, focused on **Data Science & Statistics**: predictive modelling, recommendation systems, and experiment design.
 
-I like problems where the model is only half the job: knowing whether a result is *actually* significant matters just as much.
-
+I like problems where the model is only half the job: knowing whether a result is *actually* significant matters just as much
 ### 🔧 Toolkit
 `Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `Streamlit`
 
@@ -12,6 +11,9 @@ I like problems where the model is only half the job: knowing whether a result i
 **[Song Recommendation System](https://github.com/lewistang-uk/song-recommendation-system)**
 Multi-view recommender (audio + lyrics) for Taylor Swift's catalogue, with a custom historical-weighting scheme validated with a properly powered A/B-simulation (1,249 users/arm, Bonferroni-corrected). Treatment outperformed control 80.3% vs 71.3% (p < 0.001).
 **[Live demo →](https://song-recommendation-system-d4iswpem8dnzoxdgqgzadv.streamlit.app/)**
+
+**[Commute Status](https://github.com/lewistang-uk/commute-status)**
+Dashboard of live departure information to aid commute, using the TfL API. Automated delay and stale API detection, average wait-time estimation, deployed using Streamlit. **[Dashboard →](https://twwlkzgnhepagkezvnhshj.streamlit.app/)**
 
 **[Health Risk Prediction](https://github.com/lewistang-uk/health-risk-prediction)**
 Classification pipeline on 690k+ records (Kaggle Playground S6E7). Compared 4 models on balanced accuracy for class imbalance; best model hit 0.937 validation / 0.933 leaderboard, with permutation importance identifying sleep and stress as top predictors.

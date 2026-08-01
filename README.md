@@ -14,7 +14,7 @@ Multi-view recommender (audio + lyrics) for Taylor Swift's catalogue, with a cus
 **[Live demo →](https://song-recommendation-system-d4iswpem8dnzoxdgqgzadv.streamlit.app/)**
 
 **[🚆 Commute Status](https://github.com/lewistang-uk/commute-status)**
-Dashboard of live departure information to aid commute, using the TfL API. Automated delay and stale API detection, average wait-time estimation, deployed using Streamlit. **[Dashboard →](https://twwlkzgnhepagkezvnhshj.streamlit.app/)**
+Dashboard of live departure information to aid commute, using the TfL API. Stale API detection, average headway and wait-time estimation, deployed using Streamlit. **[Dashboard →](https://twwlkzgnhepagkezvnhshj.streamlit.app/)**
 
 **[🚑 Health Risk Prediction](https://github.com/lewistang-uk/health-risk-prediction)**
 Classification pipeline on 690k+ records (Kaggle Playground S6E7). Compared 4 models on balanced accuracy for class imbalance; best model hit 0.937 validation / 0.933 leaderboard, with permutation importance identifying sleep and stress as top predictors.

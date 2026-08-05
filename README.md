@@ -10,7 +10,7 @@ I like problems where the model is only half the job: knowing whether a result i
 ### 📌 Featured work
 
 **[🚆 Commute Status](https://github.com/lewistang-uk/commute-status)**
-Dashboard of live departure information to aid commute, using the TfL API. Automated data collection pipeline using Google Cloud Scheduler and GitHub Actions. Stale API detection, average headway and wait-time estimation, deployed using Streamlit. **[Dashboard →](https://twwlkzgnhepagkezvnhshj.streamlit.app/)**
+Dashboard of live departure information to aid commute, using the TfL API. Automated data collection pipeline using Google Cloud Scheduler and GitHub Actions. Prediction of destination changes, stale API detection, average headway and wait-time estimation, deployed using Streamlit. **[Dashboard →](https://twwlkzgnhepagkezvnhshj.streamlit.app/)**
 
 **[🎵 Song Recommendation System](https://github.com/lewistang-uk/song-recommendation-system)**
 Multi-view recommender (audio + lyrics) for Taylor Swift's discography, with a custom historical-weighting scheme validated with a properly powered A/B-simulation (1,249 users/arm, Bonferroni-corrected). Treatment outperformed control 80.3% vs 71.3% (p < 0.001).

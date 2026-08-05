@@ -5,7 +5,7 @@ Mathematics student at Imperial College London, focused on **Data Science & Stat
 I like problems where the model is only half the job: knowing whether a result is *actually* significant and creating an interesting narrative matters just as much.
 
 ### 🔧 Toolkit
-`Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `Streamlit`
+`Python` · `SQL` · `SQLite` · `pandas` · `NumPy` · `scikit-learn` · `matplotlib` · `Seaborn` · `Streamlit` 
 
 ### 📌 Featured work
 

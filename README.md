@@ -19,7 +19,9 @@ Multi-view recommender (audio + lyrics) for Taylor Swift's discography, with a c
 **[🚑 Health Risk Prediction](https://github.com/lewistang-uk/health-risk-prediction)**
 Classification pipeline on 690k+ records (Kaggle Playground S6E7). Compared 4 models on balanced accuracy for class imbalance; best model hit 0.937 validation / 0.933 leaderboard, with permutation importance identifying sleep and stress as top predictors.
 
-**[📑 Marketing Campaign Analysis](https://github.com/lewistang-uk/marketing-campaign-sql)**
-SQL-driven analysis of a 4-table, 400k-event ad campaign dataset, translating query results into concrete budget-allocation recommendations.
+### 📋 Currently working on:
+
+**[🎄 Advent of Code in SQL](https://github.com/lewistang-uk/aoc-in-sql)**
+Solutions to Advent of Code 2025 problems using SQLite. Workarounds for regular expressions and recursion using mathematics. Creative applications of recursive CTEs, gaps and islands logic, and window functions.
 
 ### 📫 [LinkedIn](https://linkedin.com/in/lewis-tang-uk)

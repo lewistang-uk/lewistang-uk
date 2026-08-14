@@ -22,6 +22,6 @@ Classification pipeline on 690k+ records (Kaggle Playground S6E7). Compared 4 mo
 ### 📋 Currently working on:
 
 **[🎄 Advent of Code in SQL](https://github.com/lewistang-uk/aoc-in-sql)**
-Solutions to Advent of Code 2025 problems using SQLite. Workarounds for regular expressions and recursion using mathematics. Creative applications of recursive CTEs, gaps and islands logic, and window functions.
+Solutions to Advent of Code 2025 problems using SQLite. Workarounds for regular expressions and recursion using mathematics. Creative applications of recursive CTEs, gaps and islands logic, window functions, and query optimisation. 
 
 ### 📫 [LinkedIn](https://linkedin.com/in/lewis-tang-uk)

@@ -1,6 +1,6 @@
 ## Hi, I'm Lewis 👋
 
-Mathematics student at Imperial College London, focused on **Data Science & Statistics**.
+Mathematics student at Imperial College London, focused on **Technology & Data Science**.
 
 I like problems where the model is only half the job: knowing whether a result is *actually* significant and creating an interesting narrative matters just as much.
 

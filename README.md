@@ -18,7 +18,7 @@ Classification pipeline on 690k+ records (Kaggle Playground S6E7). Compared 4 mo
 **[🎄 Advent of Code in SQL](https://github.com/lewistang-uk/aoc-in-sql)**
 Solutions to Advent of Code problems using SQLite for all non-I/O computation. Each part is solved in exactly one query. Workarounds for regular expressions and recursion using mathematics and string methods. Creative applications of recursive CTEs, gaps and islands logic, window functions, and query optimisation. 
 
-**[🔢](https://github.com/lewistang-uk/query-theorem)**
+**[🔢 Theorem Query Tool](https://github.com/lewistang-uk/query-theorem)**
 Tool to find descriptions of theorems and their prerequisites for selected modules (Year 2 Mathematics). **[Link](https://query-theorem.streamlit.app/)**
 
 ### 📫 [LinkedIn](https://linkedin.com/in/lewis-tang-uk)
